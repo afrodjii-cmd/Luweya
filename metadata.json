@@ -1,0 +1,5 @@
+{
+  "name": "Luweya - Localizador de ATMs",
+  "description": "Luweya é um aplicativo nacional de Angola que ajuda os usuários a localizar caixas eletrônicos (ATMs) com dinheiro disponível, mostrando as notas (cédulas) em estoque. Facilita o acesso a dinheiro e oferece serviços de pagamento e recarga.",
+  "requestFramePermissions": []
+}
